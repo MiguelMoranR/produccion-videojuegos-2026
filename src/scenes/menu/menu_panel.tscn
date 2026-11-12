@@ -31,6 +31,12 @@ grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(1.6186523, 1.5192307)
 
+[node name="BtnBuyPanelInteractive" type="Button" parent="VBoxMenu" unique_id=305443110]
+layout_mode = 2
+text = "Compra interactiva"
+script = ExtResource("2_o25ln")
+target_scene = "uid://c1mk7dfhoxiue"
+
 [node name="BtnBuyPanel" type="Button" parent="VBoxMenu" unique_id=1789957080]
 layout_mode = 2
 text = "Iniciar Compra"

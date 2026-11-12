@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="IngredientData" format=3 uid="uid://2xya42acl1b0"]
+
+[ext_resource type="Script" uid="uid://b0f5wm7bymcys" path="res://src/data/ingredient_data.gd" id="1_kw1sd"]
+[ext_resource type="Texture2D" uid="uid://dwgcaj0ea0s3n" path="res://src/scenes/buying_process/assets/olives.jpg" id="2_5cd5m"]
+
+[resource]
+script = ExtResource("1_kw1sd")
+id = "olives"
+display_name = "Aceitunas"
+texture = ExtResource("2_5cd5m")
+metadata/_custom_type_script = "uid://b0f5wm7bymcys"

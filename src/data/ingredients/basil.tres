@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="IngredientData" format=3 uid="uid://b53vf33m3knde"]
+
+[ext_resource type="Script" uid="uid://b0f5wm7bymcys" path="res://src/data/ingredient_data.gd" id="1_ollqo"]
+[ext_resource type="Texture2D" uid="uid://dkthjiqjkkj" path="res://src/scenes/buying_process/assets/basil.jpeg" id="2_w1v1a"]
+
+[resource]
+script = ExtResource("1_ollqo")
+id = "basil"
+display_name = "Albahaca"
+texture = ExtResource("2_w1v1a")
+metadata/_custom_type_script = "uid://b0f5wm7bymcys"

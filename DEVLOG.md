@@ -1,17 +1,24 @@
-## [2026-XX-XX] - Laboratorio 8: Evaluación y Mejora de UX
+## [2026-XX-XX] - Laboratorio 9: Interfaz Dinámica y Representación de Datos
+
 ### Actividades Realizadas
-- Se realizó una prueba de uso del proyecto.
-- Se identificaron oportunidades de mejora de UX.
-- Se propusieron mejoras para la interacción de Pizza Rush.
-- Se aplicaron convenciones visuales e iconografía.
-- Se configuraron estados visuales para botones.
-- Se refinó la jerarquía visual de las interfaces.
-- Se incorporaron elementos gráficos para mejorar el contexto visual.
-- Se refinó la interfaz del sistema de compra.
-- Se mejoró la comunicación del resultado de la compra.
+
+- Se creó `IngredientData` mediante `Resource`.
+- Se crearon recursos para los diferentes ingredientes.
+- Se implementó una interfaz auto-poblada.
+- Se implementó la selección de las partes de la pizza.
+- Se incorporó la selección de ingredientes.
+- Se actualizó visualmente la composición de la pizza.
+- Se incorporó retroalimentación visual mediante `Tween`.
+
 ### Desafíos y Soluciones
-* **Desafío:** 
-* **Solución:** 
+
+* **Desafío:**
+* **Solución:**
+
+* **Desafío:**
+* **Solución:**
+
 ### Estado Final
-Se realizó una evaluación de la experiencia de usuario y se aplicaron
-mejoras visuales y de comunicación sobre el proyecto.
+
+Se implementó una interfaz dinámica para seleccionar ingredientes
+y modificar visualmente la composición de una pizza.

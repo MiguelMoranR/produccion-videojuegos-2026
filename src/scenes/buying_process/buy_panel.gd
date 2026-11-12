@@ -95,3 +95,5 @@ func _on_item_pressed(tipo_item: String) -> void:
 func _on_btn_volver_pressed() -> void:
 	get_tree().change_scene_to_file("res://src/scenes/menu/menu_panel.tscn")
 	
+func _on_ingredient_selected(ingredient : IngredientData):
+	$PizzaComposition._on_ingredient_selected(ingredient)

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="IngredientData" format=3 uid="uid://xs0jpxn5ba50"]
+
+[ext_resource type="Script" uid="uid://b0f5wm7bymcys" path="res://src/data/ingredient_data.gd" id="1_wdj2e"]
+[ext_resource type="Texture2D" uid="uid://drj5ejygrqmq5" path="res://src/scenes/buying_process/assets/tomato.png" id="2_xr46i"]
+
+[resource]
+script = ExtResource("1_wdj2e")
+id = "tomato"
+display_name = "Tomate"
+texture = ExtResource("2_xr46i")
+metadata/_custom_type_script = "uid://b0f5wm7bymcys"

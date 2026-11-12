@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="IngredientData" format=3 uid="uid://ddxkvcnccn6jv"]
+
+[ext_resource type="Script" uid="uid://b0f5wm7bymcys" path="res://src/data/ingredient_data.gd" id="1_dos48"]
+[ext_resource type="Texture2D" uid="uid://dp1u3i4nqjib1" path="res://src/scenes/buying_process/assets/pepperoni.png" id="2_veng4"]
+
+[resource]
+script = ExtResource("1_dos48")
+id = "pepperoni"
+display_name = "Pepperoni"
+texture = ExtResource("2_veng4")
+metadata/_custom_type_script = "uid://b0f5wm7bymcys"

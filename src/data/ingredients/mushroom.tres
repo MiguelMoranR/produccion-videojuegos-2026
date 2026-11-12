@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="IngredientData" format=3 uid="uid://ckg38gtmw0on5"]
+
+[ext_resource type="Script" uid="uid://b0f5wm7bymcys" path="res://src/data/ingredient_data.gd" id="1_0qaem"]
+[ext_resource type="Texture2D" uid="uid://bdxksa47pyrok" path="res://src/scenes/buying_process/assets/mushroom.png" id="2_c6wbr"]
+
+[resource]
+script = ExtResource("1_0qaem")
+id = "mushroom"
+display_name = "Champiñon"
+texture = ExtResource("2_c6wbr")
+metadata/_custom_type_script = "uid://b0f5wm7bymcys"

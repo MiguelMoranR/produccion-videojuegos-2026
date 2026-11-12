@@ -1,0 +1,92 @@
+[gd_scene format=3 uid="uid://c1mk7dfhoxiue"]
+
+[ext_resource type="Script" uid="uid://bwre45il5cnwx" path="res://src/scenes/buying_process/buy_panel_interactive.gd" id="1_u4yhm"]
+[ext_resource type="Script" uid="uid://ca58bvuyia7ww" path="res://src/components/navigation/button_nav.gd" id="2_0shg5"]
+[ext_resource type="Theme" uid="uid://d3ub8xiosggl2" path="res://src/assets/ui/ui_theme.tres" id="3_5c36o"]
+[ext_resource type="Texture2D" uid="uid://cfkl7j5axcban" path="res://src/scenes/buying_process/assets/corn.jpeg" id="4_0shg5"]
+[ext_resource type="Script" uid="uid://jcj8pv0pkj5r" path="res://pizza_composition.gd" id="4_5c36o"]
+
+[node name="BuyPanelInteractive" type="Control" unique_id=1456396328]
+layout_mode = 3
+anchor_right = 1.0
+anchor_bottom = 1.0030864
+offset_top = -1.0
+offset_bottom = -1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+script = ExtResource("1_u4yhm")
+metadata/_edit_use_anchors_ = true
+
+[node name="IngredientScroll" type="ScrollContainer" parent="." unique_id=1485732444]
+layout_mode = 0
+offset_top = 3.0
+offset_right = 688.0
+offset_bottom = 511.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="IngredientScroll" unique_id=503660392]
+layout_mode = 2
+
+[node name="LblTitle" type="Label" parent="IngredientScroll/VBoxContainer" unique_id=1561194101]
+layout_mode = 2
+text = "Pantalla de simulación Interactiva - Paso 1"
+
+[node name="IngredientList" type="VBoxContainer" parent="IngredientScroll/VBoxContainer" unique_id=903227587]
+layout_mode = 2
+
+[node name="LblTotal" type="Label" parent="IngredientScroll/VBoxContainer" unique_id=2089070561]
+layout_mode = 2
+
+[node name="BtnVolver" type="Button" parent="IngredientScroll/VBoxContainer" unique_id=948215326]
+layout_mode = 2
+text = "Volver al Menú"
+script = ExtResource("2_0shg5")
+target_scene = "uid://5efb1pfc8ef5"
+
+[node name="BtnBuy" type="Button" parent="IngredientScroll/VBoxContainer" unique_id=667455376]
+layout_mode = 2
+theme = ExtResource("3_5c36o")
+text = "Continuar compra"
+script = ExtResource("2_0shg5")
+target_scene = "uid://nu7a8bus2l5n"
+
+[node name="PizzaComposition" type="Control" parent="." unique_id=952597554]
+anchors_preset = 0
+offset_left = 552.0
+offset_top = 40.0
+offset_right = 1077.0
+offset_bottom = 549.0
+scale = Vector2(1.043914, 1.0128099)
+script = ExtResource("4_5c36o")
+
+[node name="LeftFlavor" type="TextureRect" parent="PizzaComposition" unique_id=815416872]
+layout_mode = 0
+offset_left = -5.0
+offset_top = 76.0
+offset_right = 549.0
+offset_bottom = 630.0
+scale = Vector2(0.782, 1)
+pivot_offset = Vector2(125, 245)
+texture = ExtResource("4_0shg5")
+
+[node name="Button" type="Button" parent="PizzaComposition/LeftFlavor" unique_id=499671794]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+flat = true
+
+[node name="RightFlavor" type="TextureRect" parent="PizzaComposition" unique_id=1824191285]
+layout_mode = 0
+offset_left = 193.50255
+offset_top = 15.797636
+offset_right = 747.50256
+offset_bottom = 569.7976
+scale = Vector2(0.65514284, 0.8420237)
+texture = ExtResource("4_0shg5")
+flip_h = true
+
+[node name="Button" type="Button" parent="PizzaComposition/RightFlavor" unique_id=1872502177]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+flat = true

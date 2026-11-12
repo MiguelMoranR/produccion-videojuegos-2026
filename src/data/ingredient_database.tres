@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="IngredientDatabase" format=3 uid="uid://ctpffi5jhff3q"]
+
+[ext_resource type="Script" uid="uid://b0f5wm7bymcys" path="res://src/data/ingredient_data.gd" id="1_4fh6a"]
+[ext_resource type="Resource" uid="uid://dpq2afqveo84q" path="res://src/data/ingredients/bacon.tres" id="2_ga1s0"]
+[ext_resource type="Script" uid="uid://chdj01dhhpegt" path="res://src/data/ingredient_database.gd" id="2_v1ivg"]
+[ext_resource type="Resource" uid="uid://xs0jpxn5ba50" path="res://src/data/ingredients/tomato.tres" id="3_ga1s0"]
+[ext_resource type="Resource" uid="uid://b53vf33m3knde" path="res://src/data/ingredients/basil.tres" id="4_ecd8x"]
+[ext_resource type="Resource" uid="uid://c4mmf1n42lr28" path="res://src/data/ingredients/corn.tres" id="5_py16j"]
+[ext_resource type="Resource" uid="uid://ctn7vroevqf46" path="res://src/data/ingredients/ham.tres" id="6_j6rgb"]
+[ext_resource type="Resource" uid="uid://ckg38gtmw0on5" path="res://src/data/ingredients/mushroom.tres" id="7_a4l1j"]
+[ext_resource type="Resource" uid="uid://2xya42acl1b0" path="res://src/data/ingredients/olives.tres" id="8_x8pts"]
+[ext_resource type="Resource" uid="uid://cm004khohk1ys" path="res://src/data/ingredients/onion.tres" id="9_2vs1s"]
+[ext_resource type="Resource" uid="uid://ddxkvcnccn6jv" path="res://src/data/ingredients/pepperoni.tres" id="10_7nl2b"]
+[ext_resource type="Resource" uid="uid://bclacwrbn0cak" path="res://src/data/ingredients/pineapple.tres" id="11_3w2by"]
+
+[resource]
+script = ExtResource("2_v1ivg")
+ingredients = Array[ExtResource("1_4fh6a")]([ExtResource("2_ga1s0"), ExtResource("3_ga1s0"), ExtResource("4_ecd8x"), ExtResource("5_py16j"), ExtResource("6_j6rgb"), ExtResource("7_a4l1j"), ExtResource("8_x8pts"), ExtResource("9_2vs1s"), ExtResource("10_7nl2b"), ExtResource("11_3w2by")])
+metadata/_custom_type_script = "uid://chdj01dhhpegt"

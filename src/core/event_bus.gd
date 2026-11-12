@@ -13,3 +13,5 @@ signal item_added(item_id: String)
 signal total_changed(new_total: int)
 # Señal para comunicar que una actividad externa produjo un cupón
 signal coupon_obtained(coupon: Dictionary)
+signal ingredient_selected(ingredient_id: String, half: int)
+signal pizza_total_changed(new_total: int)

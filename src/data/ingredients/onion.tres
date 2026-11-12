@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="IngredientData" format=3 uid="uid://cm004khohk1ys"]
+
+[ext_resource type="Script" uid="uid://b0f5wm7bymcys" path="res://src/data/ingredient_data.gd" id="1_kt154"]
+[ext_resource type="Texture2D" uid="uid://cyugn2nivw2cn" path="res://src/scenes/buying_process/assets/onion.jpg" id="2_biwnk"]
+
+[resource]
+script = ExtResource("1_kt154")
+id = "onion"
+display_name = "Cebolla"
+texture = ExtResource("2_biwnk")
+metadata/_custom_type_script = "uid://b0f5wm7bymcys"

@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="IngredientData" format=3 uid="uid://bclacwrbn0cak"]
+
+[ext_resource type="Script" uid="uid://b0f5wm7bymcys" path="res://src/data/ingredient_data.gd" id="1_whbnd"]
+[ext_resource type="Texture2D" uid="uid://jfk1y7r484te" path="res://src/scenes/buying_process/assets/pineaple.jpg" id="2_xdnay"]
+
+[resource]
+script = ExtResource("1_whbnd")
+texture = ExtResource("2_xdnay")
+metadata/_custom_type_script = "uid://b0f5wm7bymcys"
