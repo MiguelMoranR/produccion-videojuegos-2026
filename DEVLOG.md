@@ -1,24 +1,21 @@
-## [2026-XX-XX] - Laboratorio 9: Interfaz Dinámica y Representación de Datos
-
+## [2026-11-13] - Laboratorio 10: Depuración y Pruebas de Software
 ### Actividades Realizadas
-
-- Se creó `IngredientData` mediante `Resource`.
-- Se crearon recursos para los diferentes ingredientes.
-- Se implementó una interfaz auto-poblada.
-- Se implementó la selección de las partes de la pizza.
-- Se incorporó la selección de ingredientes.
-- Se actualizó visualmente la composición de la pizza.
-- Se incorporó retroalimentación visual mediante `Tween`.
-
+- Se inspeccionó la ejecución del código mediante breakpoints.
+- Se exploraron las herramientas de depuración de Godot.
+- Se identificaron y clasificaron casos de prueba.
+- Se diseñó una prueba unitaria para una función del proyecto.
+- Se exploró la automatización de pruebas mediante GdUnit4.
+- Se desarrolló el reto autónomo propuesto en el laboratorio.
 ### Desafíos y Soluciones
-
 * **Desafío:**
 * **Solución:**
-
 * **Desafío:**
 * **Solución:**
-
+### Resultados de las Pruebas
+- **Función probada:**
+- **Casos diseñados:**
+- **Casos ejecutados:**
+- **Casos aprobados:**
+- **Casos fallidos:**
 ### Estado Final
-
-Se implementó una interfaz dinámica para seleccionar ingredientes
-y modificar visualmente la composición de una pizza.
+[Describa el estado final de las pruebas, los problemas resueltos y los aspectos que quedaron pendientes].
