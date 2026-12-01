@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://vvy08hx1p8y3"]
+
+[sub_resource type="GDScript" id="GDScript_ci3yd"]
+script/source = "extends Control
+
+@onready var btn_buypanel: Button = $VBoxMenu/BtnInscripcion
+@onready var btn_config: Button = $VBoxMenu/BtnIniciar
+@onready var btn_credits: Button = $VBoxMenu/BtnConfig
+@onready var btn_exit: Button = $VBoxMenu/BtnSalir
+
+func _ready() -> void:
+	# Conectar botones mediante funciones anónimas (lambdas) inline de emisión global
+#	btn_buypanel.pressed.connect(func() -> void:
+#		EventBus.navigation_requested.emit(\"res://src/scenes/simulation/buy_panel.tscn\")
+	#)
+	#btn_config.pressed.connect(func() -> void:
+	#	EventBus.navigation_requested.emit(\"res://src/scenes/config/config_panel.tscn\")
+#	)
+	#btn_credits.pressed.connect(func() -> void:
+	#	EventBus.navigation_requested.emit(\"res://src/scenes/credits/credits_panel.tscn\")
+	#)
+	btn_exit.pressed.connect(func() -> void:
+		get_tree().quit()
+	)
+"
+
+[node name="MenuPanel" type="Control" unique_id=457986759]
+layout_mode = 3
+anchors_preset = 0
+script = SubResource("GDScript_ci3yd")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=159778964]
+layout_mode = 0
+offset_left = 423.0
+offset_top = 61.0
+offset_right = 540.0
+offset_bottom = 197.0
+
+[node name="BtnInscripcion" type="Button" parent="VBoxContainer" unique_id=104228869]
+layout_mode = 2
+text = "Inscripción"
+
+[node name="BtnIniciar" type="Button" parent="VBoxContainer" unique_id=2111454358]
+layout_mode = 2
+text = "Iniciar Juego"
+
+[node name="BtnConfig" type="Button" parent="VBoxContainer" unique_id=2062633124]
+layout_mode = 2
+text = "Configuración"
+
+[node name="BtnSalir" type="Button" parent="VBoxContainer" unique_id=1833834757]
+layout_mode = 2
+text = "Salir del Juego"
+
+[node name="Label" type="Label" parent="." unique_id=814004716]
+layout_mode = 0
+offset_left = 361.0
+offset_top = 10.0
+offset_right = 616.0
+offset_bottom = 33.0
+text = "Bienvenidos a obtener premios!!!"

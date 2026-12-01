@@ -1,0 +1,80 @@
+[gd_scene format=3 uid="uid://vvy08hx1p8y3"]
+
+[ext_resource type="Theme" uid="uid://dpw7kcaghawus" path="res://src/assents/ui/ui_theme.tres" id="1_3fi7p"]
+[ext_resource type="Texture2D" uid="uid://b3fi53wh60sa7" path="res://Ruleta inicio.jpeg" id="2_o25ln"]
+
+[sub_resource type="GDScript" id="GDScript_ci3yd"]
+script/source = "extends Control
+
+@onready var btn_iniciar: Button = $VBoxContainer/BtnIniciar
+@onready var btn_config: Button = $VBoxContainer/BtnConfig
+@onready var btn_exit: Button = $VBoxContainer/BtnSalir
+
+func _ready() -> void:
+	btn_exit.pressed.connect(func() -> void:
+		get_tree().quit()
+	)
+
+
+func _on_btn_iniciar_pressed() -> void:
+	get_tree().change_scene_to_file(\"res://src/scenes/RuletaScene.tscn\")
+"
+
+[node name="MenuPanel" type="Control" unique_id=457986759]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 74.0
+offset_top = 114.0
+offset_right = 74.0
+offset_bottom = 114.0
+script = SubResource("GDScript_ci3yd")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=159778964]
+layout_mode = 0
+offset_left = 419.0
+offset_top = 68.0
+offset_right = 627.0
+offset_bottom = 204.0
+scale = Vector2(1.0029577, 1.9347825)
+
+[node name="BtnInscripcion" type="Button" parent="VBoxContainer" unique_id=104228869]
+layout_mode = 2
+theme = ExtResource("1_3fi7p")
+text = "Inscripción"
+
+[node name="BtnIniciar" type="Button" parent="VBoxContainer" unique_id=2111454358]
+layout_mode = 2
+theme = ExtResource("1_3fi7p")
+text = "Iniciar Juego"
+
+[node name="BtnConfig" type="Button" parent="VBoxContainer" unique_id=2062633124]
+layout_mode = 2
+theme = ExtResource("1_3fi7p")
+text = "Configuración"
+
+[node name="BtnSalir" type="Button" parent="VBoxContainer" unique_id=1833834757]
+layout_mode = 2
+theme = ExtResource("1_3fi7p")
+text = "Salir del Juego"
+
+[node name="Label" type="Label" parent="." unique_id=814004716]
+layout_mode = 0
+offset_left = 317.0
+offset_top = -47.000004
+offset_right = 574.0
+offset_bottom = -22.000004
+scale = Vector2(1.7584536, 2.024638)
+text = "Bienvenidos a obtener premios!!!"
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=953900503]
+z_index = -1
+layout_mode = 0
+offset_left = -71.99997
+offset_top = -116.0
+offset_right = 667.0
+offset_bottom = 299.0
+scale = Vector2(1.5599988, 1.5635722)
+mouse_filter = 2
+texture = ExtResource("2_o25ln")
+
+[connection signal="pressed" from="VBoxContainer/BtnIniciar" to="." method="_on_btn_iniciar_pressed"]
